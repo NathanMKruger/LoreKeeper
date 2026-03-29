@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>LoreKeeper - Play Session</title>
+</head>
+
+<header>
+    <nav class="homeBtn">
+        <a href="welcome.html"><button class="homeBtn">Home</button></a>
+        <button class="saveBtn">Save</button>
+    </nav>
+</header>
+
+<body>
+    <h2>LoreKeeper</h2>
+    <div class="gameplayContainer">
+        <div class="characterInfo">
+            <h1 class="characterName">Character Name</h1>
+            <div class="characterLevel">
+                LV. <input type="number" class="levelInput" value="1">
+            </div>
+        </div>
+        <div class="campaignStats">
+            <!-- Left side of playing area. Showing character health, abilities, and weapons-->
+            <div class="screenLeft">
+                <div style="font-size: 1.5rem;">
+                    HP: <input type="number" class="healthInput" value="0"> /0
+                </div>
+                <div style="font-size: 1.2rem; text-transform: uppercase;">Class: </div>
+                
+                <div class="infoBox">
+                    <button class="boxEditBtn">Edit</button>
+                    <span class="boxTitle">Abilities:</span>
+                </div>
+
+                <div class="infoBox">
+                    <button class="boxEditBtn">Edit</button>
+                    <span class="boxTitle">Weapons:</span>
+                </div>
+            </div>
+
+            <!-- Right side of playing area. Showing character stats. -->
+            <div class="screenRight">
+                <div class="characterStat">Strength: <input type="number" class="statInput" value="0"></div>
+                <div class="characterStat">Dexterity: <input type="number" class="statInput" value="0"></div>
+                <div class="characterStat">Constitution: <input type="number" class="statInput" value="0"></div>
+                <div class="characterStat">Intelligence: <input type="number" class="statInput" value="0"></div>
+                <div class="characterStat">Wisdom: <input type="number" class="statInput" value="0"></div>
+                <div class="characterStat">Charisma: <input type="number" class="statInput" value="0"></div>
+                <div class="characterStat">Armor: <input type="number" class="statInput" value="0"></div>
+                <div class="characterStat">Initiative: <input type="number" class="statInput" value="0"></div>
+
+                <button class="rollBtn">ROLL</button>
+            </div>
+        </div>
+
+        <div class="playerInventory">
+            <span class="boxTitle" style="font-size: 1.5rem;">Inventory:</span>
+            <div class="inventoryBox">
+                <button class="boxEditBtn">Edit</button>
+            </div>
+        </div>
+    </div>
+</html>
