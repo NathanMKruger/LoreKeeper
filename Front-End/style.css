@@ -1,4 +1,9 @@
+/* This CSS file dictates the styling for all of the HTML pages except for the majority of 
+the LifeTracker page */
+
 /* Global Styles */
+/* Within these global styles ensures that every page will adjust to the size of the window
+this webapp will be running in */
 * {
     margin: 0;
     padding: 0;
@@ -126,7 +131,7 @@ input[type="text"], input[type="number"] {
     background-color: transparent;
 }
 
-/* Sesison gampeplay screen specific styling */
+/* Session gameplay screen specific styling */
 .saveBtn {
     background-color: black;
     color: white;

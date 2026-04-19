@@ -1,0 +1,31 @@
+{
+  "name": "lorekeeper",
+  "version": "1.0.0",
+  "description": "",
+  "main": "./Back-End/controllers/routes.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node ./Back-End/controllers/routes.js",
+    "dev": "nodemon"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NathanMKruger/LoreKeeper.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/NathanMKruger/LoreKeeper/issues"
+  },
+  "homepage": "https://github.com/NathanMKruger/LoreKeeper#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.4.1"
+  }
+}

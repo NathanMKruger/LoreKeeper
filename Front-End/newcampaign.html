@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
-
+<!-- I couldn't get the read and write functinonality to work with MongoDB, 
+    so this mostly acts as a placeholder form for creating a new campaign and
+    making the initial save to the JSON data file -->
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -19,37 +21,39 @@
     <div class="container"> 
         <h1>LoreKeeper</h1>
         <h2>New Campaign:</h2>
-
+        
+        <!-- Form for filling our a character sheet for a new campaign -->
         <form id="campaignForm">
             <div class="formGroup">
                 <label>Character Name:</label>
-                <input type="text" class="fullWidth">
+                <input type="text" name="charName" class="fullWidth">
             </div>
 
             <div class="formGroup">
                 <label>Character Class:</label>
-                <input type="text" class="fullWidth">
+                <input type="text" name="charClass" class="fullWidth">
             </div>
 
             <div class="formGroup">
                 <label>Campaign Name:</label>
-                <input type="text" class="fullWidth">
+                <input type="text" name="campaignName" class="fullWidth">
             </div>
 
-            <div class="stat-row"><label>HP:</label> <input type="number" class="shortInput"></div>
-            <div class="stat-row"><label>Strength:</label> <input type="number" class="shortInput"></div>
-            <div class="stat-row"><label>Dexterity:</label> <input type="number" class="shortInput"></div>
-            <div class="stat-row"><label>Constitution:</label> <input type="number" class="shortInput"></div>
-            <div class="stat-row"><label>Intelligence:</label> <input type="number" class="shortInput"></div>
-            <div class="stat-row"><label>Wisdom:</label> <input type="number" class="shortInput"></div>
-            <div class="stat-row"><label>Charisma:</label> <input type="number" class="shortInput"></div>
-            <div class="stat-row"><label>Armor:</label> <input type="number" class="shortInput"></div>
-            <div class="stat-row"><label>Initiative:</label> <input type="number" class="shortInput"></div>
-
-            <div id="footerBtn">
-                <a href="playsession.html"><button class="btnContinue">Continue</button></a>
-            </div>
+            <div class="stat-row"><label>HP:</label> <input type="number" name="hp" class="shortInput"></div>
+            <div class="stat-row"><label>Strength:</label> <input type="number" name="strength" class="shortInput"></div>
+            <div class="stat-row"><label>Dexterity:</label> <input type="number" name="dexterity" class="shortInput"></div>
+            <div class="stat-row"><label>Constitution:</label> <input type="number" name="constitution" class="shortInput"></div>
+            <div class="stat-row"><label>Intelligence:</label> <input type="number" name="intelligence" class="shortInput"></div>
+            <div class="stat-row"><label>Wisdom:</label> <input type="number" name="wisdom" class="shortInput"></div>
+            <div class="stat-row"><label>Charisma:</label> <input type="number" name="charisma" class="shortInput"></div>
+            <div class="stat-row"><label>Armor:</label> <input type="number" name="armor" class="shortInput"></div>
+            <div class="stat-row"><label>Initiative:</label> <input type="number" name="initiative" class="shortInput"></div>
         </form>
+
+        <!-- Button to submit the form and go to the gameplay screen -->
+        <div id="footerBtn">
+            <a href="playsession.html"><button type="submit" class="btnContinue">Continue</button></a>
+        </div>
     </div>
 </body>
 </html>

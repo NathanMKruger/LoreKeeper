@@ -5,6 +5,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>LoreKeeper - LifeTracker</title>
+    <script src="../Back-End/scripts.js" defer></script>
 
 <!-- Since LifeTracker is it's own feature entirely and is a mobile-first designed feature, 
  it's styling will be done in the HTML file directly! The JS script will be called from here
@@ -102,6 +103,7 @@
 
     /* Health points display */
     .numberDisplay {
+        width: 80px;
         font-size: 10rem;
         border: 4px solid black;
         padding: 0 15px;
@@ -133,7 +135,7 @@
     }
 
     /* Roll Button */
-    .btnRoll {
+    .rollBtn {
         background-color: var(--button-bg);
         color: white;
         border: none;
@@ -146,25 +148,34 @@
         transition: 0.3s;
     }
 
-    .btnRoll:hover {
+    .rollBtn:hover {
         background-color: maroon
+    }
+
+    /* Removes the arrows from input box */
+    input::-webkit-inner-spin-button,
+    input::-webkit-outer-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
     }
 </style>
 </head>
 
 <body>
+    <!-- HTML building blocks for Player 1's space at the top of the page and flipped. -->
     <div class="trackerContainer"> 
         <div class="playerSection playerTop">
-            <button class="btnRoll">Roll</button>
+            <button class="rollBtn">Roll</button>
             <div class="controlsWrapper">
-                <div class="numberDisplay" id="hp-1">20</div>
+                <input class="numberDisplay" type="number" id="player1" value="20">
                 <div class="mathButtons">
-                    <button class="btnMath">+</button>
-                    <button class="btnMath">-</button>
+                    <button class="btnMath" data-player="player1" data-change="1">+</button>
+                    <button class="btnMath" data-player="player1" data-change="-1">-</button>
                 </div>
             </div>
         </div>
 
+        <!-- The bar splitting the two players and with the button to go to the welcome page -->
         <div class="middleBar">
             <a href="welcome.html"><button class="backArrow">&lt;</button></a>
             <div class="logoText">
@@ -173,13 +184,14 @@
             </div>
         </div>
 
+        <!-- HTML building blocks for Player 2's space at the top of the page and flipped. -->
         <div class="playerSection">
-            <button class="btnRoll">Roll</button>
+            <button class="rollBtn">Roll</button>
             <div class="controlsWrapper">
-                <div class="numberDisplay" id="hp-2">20</div>
+                <input class="numberDisplay" type="number" id="player2" value="20">
                 <div class="mathButtons">
-                    <button class="btnMath">+</button>
-                    <button class="btnMath">-</button>
+                    <button class="btnMath" data-player="player2" data-change="1">+</button>
+                    <button class="btnMath" data-player="player2" data-change="-1">-</button>
                 </div>
             </div>
         </div>
